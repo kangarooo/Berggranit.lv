@@ -72,7 +72,7 @@ function berggranit_register_work_taxonomy() {
 		'show_admin_column' => true,
 		'show_in_rest'      => true,
 		'rewrite'           => array(
-			'slug'         => 'darbi/kategorija',
+			'slug'         => 'kategorija',
 			'with_front'   => false,
 			'hierarchical' => true,
 		),

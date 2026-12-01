@@ -23,3 +23,4 @@ require_once BERGGRANIT_DIR . '/inc/contact.php';
 require_once BERGGRANIT_DIR . '/inc/seo.php';
 require_once BERGGRANIT_DIR . '/inc/demo-content.php';
 require_once BERGGRANIT_DIR . '/inc/class-berggranit-mobile-walker.php';
+require_once BERGGRANIT_DIR . '/inc/fixes.php';
