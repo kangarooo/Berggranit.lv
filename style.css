@@ -1,0 +1,17 @@
+/*
+Theme Name: Berggranit
+Theme URI: https://berggranit.lv/
+Author: Berggranit
+Author URI: https://berggranit.lv/
+Description: Editorial WordPress theme for V. Berga akmeņkaļa meistardarbnīca BERGGRANIT — granite memorials, edgings and stonework since 1975. Built around the workshop's archive, with a custom work post type, category archives, lightbox galleries and a contact request form.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 7.1
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: berggranit
+Tags: portfolio, custom-colors, custom-logo, custom-menu, featured-images, translation-ready, block-styles, wide-blocks
+*/
+
+/* The compiled stylesheet lives in assets/css/theme.css. */

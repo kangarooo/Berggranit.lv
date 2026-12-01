@@ -1,0 +1,106 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 2,
+	"settings": {
+		"appearanceTools": true,
+		"layout": {
+			"contentSize": "760px",
+			"wideSize": "1100px"
+		},
+		"color": {
+			"defaultPalette": false,
+			"palette": [
+				{ "slug": "paper", "color": "#f3efe7", "name": "Kaļķakmens" },
+				{ "slug": "paper-2", "color": "#eae3d7", "name": "Kaļķakmens tumšāks" },
+				{ "slug": "ink", "color": "#17150f", "name": "Granīts" },
+				{ "slug": "ink-2", "color": "#39352c", "name": "Grafīts" },
+				{ "slug": "muted", "color": "#736d61", "name": "Pelēkais" },
+				{ "slug": "accent", "color": "#5d6b55", "name": "Sūna" },
+				{ "slug": "brass", "color": "#b08d57", "name": "Misiņš" },
+				{ "slug": "dark", "color": "#13120f", "name": "Nakts" },
+				{ "slug": "light", "color": "#f5f1e8", "name": "Krīts" }
+			],
+			"custom": true,
+			"customDuotone": false,
+			"defaultGradients": false,
+			"gradients": []
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"slug": "serif",
+					"name": "Playfair Display",
+					"fontFamily": "\"Playfair Display\", \"Times New Roman\", Times, serif"
+				},
+				{
+					"slug": "sans",
+					"name": "Inter",
+					"fontFamily": "\"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+				}
+			],
+			"fontSizes": [
+				{ "slug": "small", "size": "0.8125rem", "name": "Mazs" },
+				{ "slug": "medium", "size": "1rem", "name": "Pamats" },
+				{ "slug": "large", "size": "1.375rem", "name": "Liels" },
+				{ "slug": "x-large", "size": "2rem", "name": "Ļoti liels" },
+				{ "slug": "xx-large", "size": "3rem", "name": "Virsraksts" }
+			]
+		},
+		"spacing": {
+			"units": [ "px", "em", "rem", "vw", "vh", "%" ],
+			"blockGap": true
+		},
+		"border": {
+			"color": true,
+			"radius": false,
+			"style": true,
+			"width": true
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--paper)",
+			"text": "var(--wp--preset--color--ink)"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--sans)",
+			"fontSize": "1rem",
+			"lineHeight": "1.8"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--serif)",
+					"fontWeight": "400",
+					"lineHeight": "1.1"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "clamp(2.6rem, 6vw, 6rem)",
+					"lineHeight": "0.98"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "clamp(1.9rem, 3.6vw, 3.2rem)",
+					"lineHeight": "1.05"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "clamp(1.4rem, 2.2vw, 2rem)",
+					"lineHeight": "1.15"
+				}
+			},
+			"link": {
+				"color": { "text": "var(--wp--preset--color--accent)" }
+			}
+		},
+		"spacing": {
+			"blockGap": "1.25rem"
+		}
+	}
+}
